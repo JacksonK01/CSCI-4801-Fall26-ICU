@@ -20,7 +20,7 @@ Intellij not installed for Adam and Sohom.
 
 
 Actions:
-Tasks have been distributed properly and assigned via the meeting.
+Tasks for product backlog have been distributed properly and assigned via the meeting.
 Task list created via meeting goes as follows:
 ID: SB-1
 From: PB-1
