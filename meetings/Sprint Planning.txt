@@ -1,0 +1,172 @@
+﻿Sprint Planning Meeting:
+Date: 12/7/2026
+Time: 2:30pm-3:30pm
+Attendance:
+Notes by: Jackson Kirchner
+
+Agenda:
+-Everyone has viewed the preface document
+-Is everyone on the GitHub?
+-Can everyone run the code?
+-Confirm roles and module assignments
+-Adam explains user stories
+-Ask for a third user stories involving fixing the bugs once all found for the extra credit. 
+-Fill in sprint backlog
+-After the meeting: commit the backlogs and the planning minutes to GitHub
+
+
+Blockers: Sohom and Arnav, are not on the github (Solved)
+Intellij not installed for Adam and Sohom. 
+
+
+Actions:
+Tasks have been distributed properly and assigned via the meeting.
+Task list created via meeting goes as follows:
+ID: SB-1
+From: PB-1
+Task: Record and report bug in ICU Codebase for Roster Ingestion Module
+Owner: Sohom
+Acceptance Criteria: All bugs have been reported
+Estimate: ~1
+Status: Not started / In progress / Completed
+
+
+ID: SB-2
+From: PB-1
+Task: Record and report bug in ICU Codebase for Student Lookup and Disambiguation
+Owner: Sohom
+Acceptance Criteria: All bugs have been reported
+Estimate: ~1
+Status: Not started / In progress / Completed
+
+
+ID: SB-3
+From: PB-1
+Task: Record and report bug in ICU Codebase for Image Matching and Threshold
+Owner: Jackson
+Acceptance Criteria: All bugs have been reported
+Estimate: ~1
+Status: Not started / In progress / Completed
+
+
+ID: SB-4
+From: PB-1
+Task: Record and report bug in ICU Codebase for OCS Evidence Export
+Owner: Adam
+Acceptance Criteria: All bugs have been reported
+Estimate: ~1
+Status: Not started / In progress / Completed
+
+
+ID: SB-5
+From: PB-1
+Task: Record and report bug in ICU Codebase for Override and Session Logging
+Owner: Arnav
+Acceptance Criteria: All bugs have been reported
+Estimate: ~1
+Status: Not started / In progress / Completed
+
+ID: SB-6
+From: PB-1
+Task: Fill out the Traceability matrix for Test Document. 
+Owner: Arnav
+Acceptance Criteria: Traceability matrix has been added to test document.
+Estimate: ~1
+Status: Not started / In progress / Completed
+
+
+ID: SB-7
+From: PB-1
+Task: Fill out the Test document's objective and definitions.
+Owner: Sohom
+Acceptance Criteria: Test document's objective and definitions are defined.
+Estimate: ~1
+Status: Not started / In progress / Completed
+
+
+ID: SB-6
+From: PB-2
+Task: Write Roster Ingestion Module tests and record results
+Owner: Sohom
+Acceptance Criteria: Tests are committed to GitHub and are entered into Test Documentation
+Estimate: ~2-3
+Status: Not started / In progress / Completed
+
+
+ID: SB-7
+From: PB-2
+Task: Write Student Lookup and Disambiguation tests and record results
+Owner: Sohom
+Acceptance Criteria: Tests are committed to GitHub and are entered into Test Documentation
+Estimate: ~2-3
+Status: Not started / In progress / Completed
+
+ID: SB-8
+From: PB-2
+Task: Write Image Matching and Threshold and record results
+Owner: Jackson
+Acceptance Criteria: Tests are committed to GitHub and are entered into Test Documentation
+Estimate: ~2-3
+Status: Not started / In progress / Completed
+
+
+ID: SB-9
+From: PB-2
+Task: Write OCS Evidence Export tests and record results
+Owner: Adam
+Acceptance Criteria: Tests are committed to GitHub and are entered into Test Documentation
+Estimate: ~2-3
+Status: Not started / In progress / Completed
+
+
+ID: SB-10
+From: PB-2
+Task: Write Override and Session Logging tests and record results
+Owner: Arnav
+Acceptance Criteria: Tests are committed to GitHub and are entered into Test Documentation
+Estimate: ~2-3
+Status: Not started / In progress / Completed
+
+
+ID: SB-11
+From: PB-3
+Task: Fix Bugs in ICU Codebase for Roster Ingestion Module
+Owner: Sohom
+Acceptance Criteria: The program executes properly without running into any previously documented bugs. 
+Estimate: ~2-3
+Status: Not started / In progress / Completed
+
+
+ID: SB-12
+From: PB-3
+Task: Fix Bugs in ICU Codebase for Student Lookup and Disambiguation
+Owner: Sohom
+Acceptance Criteria: The program executes properly without running into any previously documented bugs. 
+Estimate: ~2-3
+Status: Not started / In progress / Completed
+
+
+ID: SB-13
+From: PB-3
+Task: Fix Bugs in ICU Codebase for Image Matching and Threshold
+Owner: Jackson
+Acceptance Criteria: The program executes properly without running into any previously documented bugs. 
+Estimate: ~2-3
+Status: Not started / In progress / Completed
+
+
+ID: SB-14
+From: PB-3
+Task: Fix Bugs in ICU Codebase for OCS Evidence Export
+Owner: Adam
+Acceptance Criteria: The program executes properly without running into any previously documented bugs. 
+Estimate: ~2-3
+Status: Not started / In progress / Completed
+
+ID: SB-15
+From: PB-3
+Task: Fix Bugs in ICU Codebase for Override and Session Logging
+Owner: Arnav
+Acceptance Criteria: The program executes properly without running into any previously documented bugs. 
+Estimate: ~2-3
+Status: Not started / In progress / Completed

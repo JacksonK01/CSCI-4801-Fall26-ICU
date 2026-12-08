@@ -23,7 +23,10 @@
 hs_err_pid*
 replay_pid*
 
-.idea
+.idea/
+.sample_captures/
+.sample_usb/
+icu.db
 
 ### VS Code ###
 .vscode/
