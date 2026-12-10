@@ -1,0 +1,20 @@
+Dec 10, 2026 | Daily Scrum #3
+Attendees: Sohom Chatterjee Arnav Jain Jackson Kirchner Adam Qureshi
+
+Will cover the following for each team member:
+What have you done since the last meeting?
+What will you work on before the next meeting?
+Any blockers?
+
+Notes
+Jackson: Committed daily scrum #2 notes, then identified bugs within ImageMatchService. Will work on finishing the tests and identifying before the next meeting. No blockers.
+Sohom: SB-1 and SB-2 are done which are reporting bugs in the ICU database. Currently working on SB-6 and SB-7. Once done will work on SB-11, and SB-12.
+Arnav: Doing the report for bugs, and then have a few tests (SB-5). Within today or tomorrow, the tests will be pushed. Then work on the traceability matrix before the next meeting. No blockers.
+Adam: Working on JUnit tests for (SB-9). Pretty much done but need to be committed to github. The failed test cases will be put into a report for SB-4. Finished JUnit tests and after meeting will commit the tests, make a report for the bugs. Then fix those bugs making all test cases pass. No Blockers.
+
+Action items
+SB-2 marked complete.
+SB-7 marked in progress.
+SB-8 marked in progress.
+
+
