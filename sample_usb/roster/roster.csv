@@ -1,0 +1,13 @@
+student_id,first_name,last_name,email,section
+1001,Alice,Smith,alice.smith@university.edu,CS101-A
+1002,Bob,Smith,bob.smith@university.edu,CS101-B
+1003,Charlie,Brown,charlie.brown@university.edu,CS101-A
+1004,Diana,Prince,diana.prince@university.edu,CS101-B
+1005,Evan,Wright,evan.wright@university.edu,CS101-A
+1006,Fiona,Gallagher,fiona.g@university.edu,CS101-C
+1007,George,Miller,george.miller@university.edu,CS101-B
+1008,Hannah,Abbott,hannah.abbott@university.edu,CS101-C
+1009,Ian,Malcolm,ian.malcolm@university.edu,CS101-A
+1010,Julia,Roberts,julia.roberts@university.edu,CS101-B
+1011,Kevin,Malone,kevin.malone@university.edu,CS101-C
+1012,Alice,Johnson,alice.johnson@university.edu,CS101-B
