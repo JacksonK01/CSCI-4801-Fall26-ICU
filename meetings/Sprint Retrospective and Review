@@ -1,0 +1,58 @@
+Dec 16, 2026 | Sprint Review/Retrospective
+Attendees: Sohom Chatterjee Arnav Jain Jackson Kirchner Adam Qureshi
+
+Review
+Demo for testing module
+Sprint Backlog items completed/not completed
+Total test cases and bugs found
+Remaining work
+
+Retro
+What went well
+Didn’t go well
+Action Items
+
+Review Responses
+Jackson:
+Demo: ImageMatchServiceTest
+Backlog: SB-8 and SB-3.
+Total Test Cases: 4
+Total Bugs: 2
+Remaining Work: Process document. Polish “Test Documentation” document. Turn in.
+Adam:
+Demo: OCSExportTest
+Backlog: SB-14
+Total Test Cases: 8
+Total Bugs: 5
+Remaining Work: Bug report
+Arnav:
+Demo: OverrideSessionLoggingTest
+Backlog: SB-5, SB-10
+Total Test Cases: 11
+Total Bugs: 6
+Remaining Work: SB-6 Traceability, Execution Report
+Sohom:
+Demo: RosterIngestionTest, StudentLookupTest
+Backlog:SB-1,SB-2,SB-6, SB-7
+Total Test Cases:10, 10 total 20
+Total Bugs:15
+Remaining Work: Bug Report
+
+
+Retrospective Responses
+Jackson:
+What went well: Meeting attendance and coordination.
+What didn’t go well: Understanding the writeup.
+Adam:
+What went well: Writing the JUnit
+What didn’t go well: Understanding all the deliverables that needed to be done
+Arnav:
+What went well: JUnit tests, test cases, communication
+What didn’t go well: Understanding Execution Report requirements, Bug report
+Sohom:
+What went well: Test cases, Unit test, communication
+What didn’t go well: Test Case format, Bug report
+
+
+
+
